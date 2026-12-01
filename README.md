@@ -8,7 +8,7 @@
    - Build Command: `npm install`
    - Start Command: `npm start`
    - Plan: Free
-3. 주소(예: `https://laputa.onrender.com`)를 학생에게 알려 줘요. 교사 화면은 같은 주소에서 **교사 관리** 버튼으로 들어가요.
+3. 주소(`https://laputa-5968.onrender.com`)를 학생에게 알려 줘요. 교사 화면은 같은 주소에서 **교사 관리** 버튼으로 들어가요.
 
 ## 알아 둘 점
 - 무료 요금제는 한동안 접속이 없으면 잠들어서, 수업 시작 전에 한 번 열어 두면 좋아요(첫 접속 30초~1분).

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: laputa
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - fromGroup: teacher-password

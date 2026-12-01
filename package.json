@@ -1,0 +1,9 @@
+{
+  "name": "laputa-server",
+  "version": "1.0.0",
+  "description": "라퓨타(생태계 균형의 하늘섬) 수업용 서버 - 구름 우편·실시간 현황",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "socket.io": "^4.7.5" }
+}
